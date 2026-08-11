@@ -66,7 +66,7 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
                       className="relative w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-charcoal-900 hover:bg-bronze-600 text-white font-bold text-xs uppercase tracking-wider px-8 py-4 rounded-full transition-all shadow-luxury-hover group"
                     >
                       <Sparkles className="w-4 h-4 text-bronze-300 group-hover:rotate-12 transition-transform" />
-                      <span>Book VIP Atelier Service</span>
+                      <span>BOOK VIP FITTING CONSULTATION</span>
                       <ArrowRight className="w-4 h-4 text-bronze-300 group-hover:translate-x-1 transition-transform" />
                     </button>
                   </div>
@@ -78,10 +78,10 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
                     href="https://wa.me/971509296916?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20inquire%20about%20custom%20tailoring."
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs uppercase tracking-wider px-6 py-4 rounded-full transition-all shadow-md"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider px-7 py-4 rounded-full transition-all shadow-md hover:shadow-lg"
                   >
-                    <MessageCircle className="w-4 h-4" />
-                    <span>WhatsApp Direct Chat</span>
+                    <MessageCircle className="w-4 h-4 text-white" />
+                    <span>WHATSAPP DIRECT CHAT</span>
                   </a>
                 </Magnetic>
 
