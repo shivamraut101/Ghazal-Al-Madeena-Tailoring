@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Ghazal Al Madeena Tailoring & Textile LLC - Al Bada Dubai',
     description: 'Premier bespoke tailoring in Al Bada Dubai. Traditional Emirati, Saudi & Kuwaiti Kanduras, Bespoke Suits, Safari Suits, Pakistani Dress & Shirt/Pant Alterations.',
-    images: ['/images/logo.png'],
+    images: ['/images/logo.webp'],
     type: 'website',
     locale: 'en_AE',
   },
@@ -61,7 +61,7 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'Tailor',
     'name': 'Ghazal Al Madeena Tailoring and Textile LLC',
-    'image': '/images/hero.png',
+    'image': '/images/hero.webp',
     'telephone': '04 341 5517',
     'address': {
       '@type': 'PostalAddress',
