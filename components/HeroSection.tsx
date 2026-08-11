@@ -33,17 +33,14 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
               </div>
             </InView>
 
-            <div className="space-y-4">
-              <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-charcoal-900 leading-[1.12]">
-                Dubai’s Benchmark in{' '}
-                <span className="bg-gradient-to-r from-bronze-600 via-amber-600 to-gold-400 bg-clip-text text-transparent italic">
-                  Bespoke Menswear
-                </span>
-                {' '}& Fine Alterations
+            <div className="space-y-2">
+              <h1 className="heading-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-charcoal-900 leading-[1.1]">
+                Bespoke Tailoring <br className="hidden sm:inline" />
+                <span className="italic text-bronze-600 font-normal">Redefined for Dubai</span>
               </h1>
               <p className="text-base sm:text-lg text-charcoal-600 max-w-2xl font-sans pt-2 leading-relaxed">
                 <TextEffect per="word">
-                  Ghazal Al Madeena crafts custom Emirati, Saudi & Kuwaiti Kanduras, bespoke executive suits, blazers, safari suits, Pakistani dresses, & precision shirt-pant alterations with 30+ years of master hand-stitching in Al Bada, Dubai.
+                  Ghazal Al Madeena crafts custom Emirati Kanduras, Italian wool executive suits, and haute couture abayas with 30+ years of master hand-stitching in Al Bada, Dubai.
                 </TextEffect>
               </p>
             </div>
