@@ -113,7 +113,7 @@ export function MorphingDialogImage({
 
   return (
     <motion.div layoutId={`dialog-image-${uniqueId}`} className={`relative ${className}`}>
-      <Image src={src} alt={alt} fill className="object-cover" />
+      <Image src={src} alt={alt} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px" className="object-cover" />
     </motion.div>
   );
 }
