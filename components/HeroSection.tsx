@@ -47,7 +47,7 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
 
             {/* CTAs with GlowEffect & Magnetic Motion Primitives */}
             <InView transition={{ duration: 0.6, delay: 0.3 }}>
-              <div className="pt-2 flex flex-col sm:flex-row sm:flex-wrap lg:flex-nowrap items-stretch sm:items-center gap-3.5 sm:gap-4">
+              <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                 {/* Primary CTA with Glow Effect */}
                 <Magnetic intensity={0.2} className="w-full sm:w-auto flex-shrink-0">
                   <div className="relative w-full sm:w-auto">
@@ -81,15 +81,6 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
                     <span className="whitespace-nowrap">WHATSAPP DIRECT CHAT</span>
                   </a>
                 </Magnetic>
-
-                {/* Direct Store Call Line */}
-                <a
-                  href="tel:043415517"
-                  className="w-full sm:w-auto text-charcoal-600 hover:text-charcoal-900 font-sans text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors px-3 py-3.5 whitespace-nowrap flex-shrink-0"
-                >
-                  <Phone className="w-3.5 h-3.5 text-bronze-500 flex-shrink-0" />
-                  <span className="whitespace-nowrap">Call Store 04 341 5517</span>
-                </a>
               </div>
             </InView>
 
