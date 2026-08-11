@@ -218,6 +218,7 @@ export default function CollectionGrid({ onOpenBookingWithService }: CollectionG
                             {/* Bookmark Micro Action */}
                             <button
                               onClick={(e) => toggleSave(e, item.id)}
+                              aria-label={isSaved ? 'Remove from favorites' : 'Save to favorites'}
                               className={`w-8 h-8 rounded-full flex items-center justify-center transition-all ${
                                 isSaved
                                   ? 'bg-bronze-600 text-white shadow-md'

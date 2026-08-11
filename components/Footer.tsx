@@ -84,6 +84,7 @@ export default function Footer() {
           <p>&copy; 2026 Ghazal Al Madeena Tailoring and Textile LLC. All Rights Reserved. Al Bada - Dubai.</p>
           <button
             onClick={scrollToTop}
+            aria-label="Scroll back to top of page"
             className="flex items-center gap-1.5 hover:text-charcoal-900 transition-colors"
           >
             <span>Back to Top</span>

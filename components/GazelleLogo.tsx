@@ -17,7 +17,7 @@ export default function GazelleLogo({ className = "w-9 h-9 sm:w-10 sm:h-10", siz
         width={size}
         height={size}
         className="w-full h-full object-contain"
-        unoptimized
+        quality={85}
         priority
       />
     </div>

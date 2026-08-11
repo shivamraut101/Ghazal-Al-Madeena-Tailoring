@@ -122,7 +122,8 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
                   src="/images/hero.webp"
                   alt="Ghazal Al Madeena Master Tailor Hand-Stitching Garment in Dubai Atelier"
                   fill
-                  sizes="(max-width: 768px) 100vw, 500px"
+                  sizes="(max-width: 640px) 92vw, (max-width: 1024px) 50vw, 500px"
+                  quality={80}
                   className="object-cover transition-transform duration-1000 group-hover:scale-105"
                   priority
                 />

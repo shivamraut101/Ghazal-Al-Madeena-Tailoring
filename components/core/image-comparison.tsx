@@ -91,8 +91,8 @@ export function ImageComparisonImage({ src, alt, position, className = '' }: Ima
           src={src}
           alt={alt}
           fill
-          priority
-          sizes="(max-width: 1200px) 100vw, 1200px"
+          sizes="(max-width: 640px) 95vw, (max-width: 1024px) 80vw, 1000px"
+          quality={80}
           className="object-cover object-center w-full h-full pointer-events-none"
         />
       </div>
@@ -108,8 +108,8 @@ export function ImageComparisonImage({ src, alt, position, className = '' }: Ima
         src={src}
         alt={alt}
         fill
-        priority
-        sizes="(max-width: 1200px) 100vw, 1200px"
+        sizes="(max-width: 640px) 95vw, (max-width: 1024px) 80vw, 1000px"
+        quality={80}
         className="object-cover object-center w-full h-full pointer-events-none"
       />
     </div>

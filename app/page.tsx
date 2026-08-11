@@ -8,10 +8,12 @@ import BespokeStudio from '@/components/BespokeStudio';
 import FabricInspector from '@/components/FabricInspector';
 import CollectionGrid from '@/components/CollectionGrid';
 import ProcessTimeline from '@/components/ProcessTimeline';
-import CraftComparisonShowcase from '@/components/CraftComparisonShowcase';
-import FaqSection from '@/components/FaqSection';
-import LocationHub from '@/components/LocationHub';
 import Footer from '@/components/Footer';
+
+// Below-the-fold sections dynamic code splitting for ultra-fast Mobile LCP & Total Blocking Time
+const CraftComparisonShowcase = dynamic(() => import('@/components/CraftComparisonShowcase'));
+const FaqSection = dynamic(() => import('@/components/FaqSection'));
+const LocationHub = dynamic(() => import('@/components/LocationHub'));
 
 // Modals dynamically imported lazily
 const FloatingConcierge = dynamic(() => import('@/components/FloatingConcierge'), {

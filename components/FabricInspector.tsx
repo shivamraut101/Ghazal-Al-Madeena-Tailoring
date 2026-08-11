@@ -132,6 +132,7 @@ export default function FabricInspector() {
 
                       <button
                         onClick={handleCopyCode}
+                        aria-label="Copy Fabric Reference Code"
                         className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-ivory-200 hover:bg-bronze-100 text-charcoal-800 text-[11px] font-semibold transition-all border border-charcoal-900/10"
                         title="Copy Fabric Reference Code"
                       >

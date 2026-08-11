@@ -110,6 +110,7 @@ export default function Navbar({ onOpenBooking }: NavbarProps) {
           <div className="lg:hidden flex items-center gap-2">
             <button
               onClick={onOpenBooking}
+              aria-label="Book fitting consultation"
               className="sm:hidden flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider bg-charcoal-900 text-white px-3 py-1.5 rounded-full"
             >
               <Calendar className="w-3 h-3 text-bronze-300" />
