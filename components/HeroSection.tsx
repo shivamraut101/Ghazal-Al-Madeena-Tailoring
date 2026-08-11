@@ -48,42 +48,47 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
               </p>
             </div>
 
-            {/* CTAs */}
-            <InView transition={{ duration: 0.6, delay: 0.2 }}>
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+            {/* CTAs with GlowEffect & Magnetic Motion Primitives */}
+            <InView transition={{ duration: 0.6, delay: 0.3 }}>
+              <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                {/* Primary CTA with Glow Effect */}
                 <Magnetic intensity={0.2} className="w-full sm:w-auto">
-                  <div className="relative group w-full">
+                  <div className="relative w-full sm:w-auto">
                     <GlowEffect
-                      colors={['#D4AF37', '#AA7C11', '#E6CA65', '#996515']}
-                      mode="rotate"
-                      blur="soft"
-                      scale={1.05}
+                      colors={['#B89243', '#D4AF37', '#E6C575', '#B89243']}
+                      mode="colorShift"
+                      blur="medium"
+                      duration={3.5}
+                      scale={0.92}
                     />
                     <button
                       onClick={onOpenBooking}
-                      className="relative w-full sm:w-auto px-7 py-4 rounded-xl bg-charcoal-900 text-white font-sans text-sm sm:text-base font-medium flex items-center justify-center gap-3 hover:bg-charcoal-800 transition-all shadow-luxury-dark group-hover:scale-[1.01]"
+                      className="relative w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-charcoal-900 hover:bg-bronze-600 text-white font-bold text-xs uppercase tracking-wider px-8 py-4 rounded-full transition-all shadow-luxury-hover group"
                     >
+                      <Sparkles className="w-4 h-4 text-bronze-300 group-hover:rotate-12 transition-transform" />
                       <span>Book VIP Atelier Service</span>
-                      <ArrowRight className="w-4 h-4 text-amber-300 group-hover:translate-x-1 transition-transform" />
+                      <ArrowRight className="w-4 h-4 text-bronze-300 group-hover:translate-x-1 transition-transform" />
                     </button>
                   </div>
                 </Magnetic>
 
+                {/* Secondary Direct WhatsApp Action */}
                 <Magnetic intensity={0.15} className="w-full sm:w-auto">
                   <a
                     href="https://wa.me/971509296916?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20inquire%20about%20custom%20tailoring."
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full sm:w-auto px-6 py-4 rounded-xl bg-white border border-charcoal-900/15 text-charcoal-800 font-sans text-sm sm:text-base font-semibold flex items-center justify-center gap-2.5 hover:border-emerald-600 hover:text-emerald-700 transition-colors shadow-luxury-light"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs uppercase tracking-wider px-6 py-4 rounded-full transition-all shadow-md"
                   >
-                    <MessageCircle className="w-4 h-4 text-emerald-600" />
-                    <span>Direct WhatsApp</span>
+                    <MessageCircle className="w-4 h-4" />
+                    <span>WhatsApp Direct Chat</span>
                   </a>
                 </Magnetic>
 
+                {/* Direct Store Call Line */}
                 <a
                   href="tel:043415517"
-                  className="w-full sm:w-auto px-5 py-4 rounded-xl text-charcoal-600 hover:text-charcoal-900 font-sans text-xs sm:text-sm font-medium flex items-center justify-center gap-2 transition-colors border border-transparent hover:border-charcoal-900/10"
+                  className="w-full sm:w-auto text-charcoal-600 hover:text-charcoal-900 font-sans text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors px-4 py-3.5"
                 >
                   <Phone className="w-3.5 h-3.5 text-bronze-500" />
                   <span>Call Store 04 341 5517</span>
