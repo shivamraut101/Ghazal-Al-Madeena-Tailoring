@@ -1,18 +1,39 @@
 'use client';
 
 import React, { useState } from 'react';
+import dynamic from 'next/dynamic';
 import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
 import BespokeStudio from '@/components/BespokeStudio';
-import FabricInspector from '@/components/FabricInspector';
-import CollectionGrid from '@/components/CollectionGrid';
-import ProcessTimeline from '@/components/ProcessTimeline';
-import CraftComparisonShowcase from '@/components/CraftComparisonShowcase';
-import FaqSection from '@/components/FaqSection';
-import LocationHub from '@/components/LocationHub';
-import Footer from '@/components/Footer';
-import FloatingConcierge from '@/components/FloatingConcierge';
-import VIPBookingModal from '@/components/VIPBookingModal';
+
+// Dynamic imports for below-the-fold components to maximize PageSpeed FCP/LCP
+const FabricInspector = dynamic(() => import('@/components/FabricInspector'), {
+  ssr: true,
+});
+const CollectionGrid = dynamic(() => import('@/components/CollectionGrid'), {
+  ssr: true,
+});
+const ProcessTimeline = dynamic(() => import('@/components/ProcessTimeline'), {
+  ssr: true,
+});
+const CraftComparisonShowcase = dynamic(() => import('@/components/CraftComparisonShowcase'), {
+  ssr: true,
+});
+const FaqSection = dynamic(() => import('@/components/FaqSection'), {
+  ssr: true,
+});
+const LocationHub = dynamic(() => import('@/components/LocationHub'), {
+  ssr: true,
+});
+const Footer = dynamic(() => import('@/components/Footer'), {
+  ssr: true,
+});
+const FloatingConcierge = dynamic(() => import('@/components/FloatingConcierge'), {
+  ssr: false,
+});
+const VIPBookingModal = dynamic(() => import('@/components/VIPBookingModal'), {
+  ssr: false,
+});
 
 export default function HomePage() {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
@@ -33,7 +54,7 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-ivory-100 flex flex-col relative">
-      {/* Navigation */}
+      {/* Primary Navigation */}
       <Navbar onOpenBooking={() => handleOpenBooking()} />
 
       {/* Main Content */}

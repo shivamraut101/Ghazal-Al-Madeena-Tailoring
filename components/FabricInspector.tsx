@@ -1,8 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import Image from 'next/image';
-import { Sparkles, MessageCircle, Copy, Check, ArrowUpRight } from 'lucide-react';
+import { Sparkles, MessageCircle, Copy, Check } from 'lucide-react';
 import { AnimatedTabs } from '@/components/core/animated-tabs';
 import { InView } from '@/components/core/in-view';
 import { Magnetic } from '@/components/core/magnetic';
@@ -76,10 +75,10 @@ export default function FabricInspector() {
   };
 
   return (
-    <section className="py-24 bg-white border-b border-charcoal-900/10">
+    <section className="py-20 sm:py-24 bg-white border-b border-charcoal-900/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <InView>
-          <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
+          <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16 space-y-3">
             <span className="text-xs uppercase tracking-[0.2em] font-bold text-bronze-600">
               Textile Library
             </span>
@@ -93,7 +92,7 @@ export default function FabricInspector() {
         </InView>
 
         <InView transition={{ duration: 0.7, delay: 0.2 }}>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 bg-ivory-100 p-6 sm:p-10 rounded-3xl border border-charcoal-900/10 shadow-luxury-light">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 bg-ivory-100 p-5 sm:p-10 rounded-3xl border border-charcoal-900/10 shadow-luxury-light">
             {/* Fabric Tabs Selector (5 cols) */}
             <div className="lg:col-span-5 space-y-3">
               <span className="text-[11px] font-bold uppercase tracking-wider text-charcoal-500 block mb-2">
@@ -108,7 +107,7 @@ export default function FabricInspector() {
             </div>
 
             {/* Fabric Details Display Card using TransitionPanel Motion Primitive (7 cols) */}
-            <div className="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl border border-bronze-300/40 shadow-luxury-hover flex flex-col justify-between">
+            <div className="lg:col-span-7 bg-white p-5 sm:p-8 rounded-2xl border border-bronze-300/40 shadow-luxury-hover flex flex-col justify-between">
               <TransitionPanel
                 activeIndex={activeIndex >= 0 ? activeIndex : 0}
                 transition={{ duration: 0.25, ease: 'easeInOut' }}
@@ -121,12 +120,12 @@ export default function FabricInspector() {
                 {fabricsList.map((f, idx) => (
                   <div key={idx}>
                     {/* Header & Swatch Code Copy Micro-Action */}
-                    <div className="flex flex-wrap items-start justify-between gap-4 mb-4">
+                    <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
                       <div>
-                        <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-bronze-600">
+                        <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-bronze-600 block">
                           {f.type}
                         </span>
-                        <h3 className="heading-serif text-2xl font-bold text-charcoal-900">
+                        <h3 className="heading-serif text-xl sm:text-2xl font-bold text-charcoal-900">
                           {f.name}
                         </h3>
                       </div>
@@ -138,12 +137,12 @@ export default function FabricInspector() {
                       >
                         {copiedCode ? (
                           <>
-                            <Check className="w-3.5 h-3.5 text-emerald-600" />
-                            <span className="text-emerald-700">Code Copied!</span>
+                            <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" />
+                            <span className="text-emerald-700 font-bold">Code Copied!</span>
                           </>
                         ) : (
                           <>
-                            <Copy className="w-3.5 h-3.5 text-bronze-600" />
+                            <Copy className="w-3.5 h-3.5 text-bronze-600 flex-shrink-0" />
                             <span>{f.code}</span>
                           </>
                         )}
@@ -156,15 +155,15 @@ export default function FabricInspector() {
 
                     {/* Specs Grid */}
                     <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-6">
-                      <div className="bg-ivory-100 p-3.5 rounded-xl border border-charcoal-900/5 hover:border-bronze-400 transition-colors">
+                      <div className="bg-ivory-100 p-3 sm:p-3.5 rounded-xl border border-charcoal-900/5 hover:border-bronze-400 transition-colors">
                         <span className="block text-[10px] uppercase text-charcoal-500 font-semibold">Origin</span>
                         <span className="block text-xs font-bold text-charcoal-900 mt-0.5">{f.origin}</span>
                       </div>
-                      <div className="bg-ivory-100 p-3.5 rounded-xl border border-charcoal-900/5 hover:border-bronze-400 transition-colors">
+                      <div className="bg-ivory-100 p-3 sm:p-3.5 rounded-xl border border-charcoal-900/5 hover:border-bronze-400 transition-colors">
                         <span className="block text-[10px] uppercase text-charcoal-500 font-semibold">Weight</span>
                         <span className="block text-xs font-bold text-charcoal-900 mt-0.5">{f.weight}</span>
                       </div>
-                      <div className="bg-ivory-100 p-3.5 rounded-xl border border-charcoal-900/5 hover:border-bronze-400 transition-colors col-span-2 sm:col-span-1">
+                      <div className="bg-ivory-100 p-3 sm:p-3.5 rounded-xl border border-charcoal-900/5 hover:border-bronze-400 transition-colors col-span-2 sm:col-span-1">
                         <span className="block text-[10px] uppercase text-charcoal-500 font-semibold">Climate</span>
                         <span className="block text-xs font-bold text-bronze-600 mt-0.5">{f.season}</span>
                       </div>
@@ -181,9 +180,9 @@ export default function FabricInspector() {
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider py-4 rounded-xl transition-all shadow-md flex items-center justify-center gap-2"
+                  className="w-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider py-3.5 sm:py-4 px-4 rounded-xl transition-all shadow-md flex items-center justify-center gap-2.5 text-center leading-snug"
                 >
-                  <MessageCircle className="w-4 h-4" />
+                  <MessageCircle className="w-4 h-4 flex-shrink-0" />
                   <span>Inquire Swatches for {current.name}</span>
                 </a>
               </Magnetic>
