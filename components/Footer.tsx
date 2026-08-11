@@ -4,6 +4,8 @@ import React from 'react';
 import Link from 'next/link';
 import { Phone, MapPin, MessageCircle, ArrowUp } from 'lucide-react';
 
+import GazelleLogo from '@/components/GazelleLogo';
+
 export default function Footer() {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -16,9 +18,7 @@ export default function Footer() {
           {/* Brand Col */}
           <div className="md:col-span-5 space-y-4">
             <Link href="/" className="flex items-center gap-3 group">
-              <div className="w-10 h-10 rounded-full bg-gold-gradient flex items-center justify-center text-white font-serif font-bold text-xl shadow-md">
-                G
-              </div>
+              <GazelleLogo className="w-10 h-10" size={44} />
               <div>
                 <span className="block font-serif text-lg font-bold text-charcoal-900">
                   GHAZAL AL MADEENA
@@ -29,7 +29,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="text-xs text-charcoal-600 max-w-sm leading-relaxed">
-              Dubai’s house for custom Emirati Kanduras, bespoke executive suits, haute couture abayas, and imported luxury textiles in Al Bada'.
+              Dubai’s house for custom Emirati Kanduras, bespoke executive suits, haute couture abayas, and imported luxury textiles in Al Bada.
             </p>
             <div className="flex items-center gap-3 pt-2">
               <a
@@ -41,7 +41,7 @@ export default function Footer() {
               </a>
               <span className="text-charcoal-300">•</span>
               <a
-                href="https://wa.me/97143415517"
+                href="https://wa.me/971509296916"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs font-semibold text-emerald-700 hover:underline flex items-center gap-1.5"
@@ -70,17 +70,18 @@ export default function Footer() {
             <div className="text-xs text-charcoal-600 space-y-1.5">
               <p className="flex items-center gap-1.5">
                 <MapPin className="w-3.5 h-3.5 text-bronze-500 flex-shrink-0" />
-                <span>Al Satwa Road, Al Bada' - Dubai, UAE</span>
+                <span>Ghazal Al Madeena Tailoring and Textile LLC, Al Bada - Dubai, UAE</span>
               </p>
-              <p>Saturday – Thursday: 9:00 AM – 10:00 PM</p>
-              <p>Friday: 4:00 PM – 10:00 PM</p>
+              <p>Sat – Mon, Wed & Thu: 9:00 AM – 10:30 PM</p>
+              <p>Tuesday: 9:00 AM – 10:00 PM</p>
+              <p>Friday: 10:00 AM – 10:00 PM</p>
             </div>
           </div>
         </div>
 
         {/* Bottom */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-charcoal-500">
-          <p>&copy; 2026 Ghazal Al Madeena Tailoring and Textile LLC. All Rights Reserved. Al Bada' - Dubai.</p>
+          <p>&copy; 2026 Ghazal Al Madeena Tailoring and Textile LLC. All Rights Reserved. Al Bada - Dubai.</p>
           <button
             onClick={scrollToTop}
             className="flex items-center gap-1.5 hover:text-charcoal-900 transition-colors"

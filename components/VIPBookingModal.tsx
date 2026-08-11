@@ -13,7 +13,7 @@ export default function VIPBookingModal({ isOpen, onClose, initialService }: VIP
   if (!isOpen) return null;
 
   const serviceTitle = initialService || 'Bespoke Fitting Consultation';
-  const whatsappUrl = `https://wa.me/97143415517?text=${encodeURIComponent(
+  const whatsappUrl = `https://wa.me/971509296916?text=${encodeURIComponent(
     `Hello Ghazal Al Madeena Tailoring! I would like to inquire & book an appointment for: ${serviceTitle}.`
   )}`;
 
@@ -47,7 +47,7 @@ export default function VIPBookingModal({ isOpen, onClose, initialService }: VIP
             Connect With Our Master Tailor
           </h3>
           <p className="text-xs text-charcoal-600 mt-1">
-            {serviceTitle ? `Inquiring for: ${serviceTitle}` : "Choose your preferred way to contact us in Al Bada', Dubai."}
+            {serviceTitle ? `Inquiring for: ${serviceTitle}` : "Choose your preferred way to contact us in Al Bada, Dubai."}
           </p>
         </div>
 
@@ -67,7 +67,7 @@ export default function VIPBookingModal({ isOpen, onClose, initialService }: VIP
               </div>
               <div className="text-left">
                 <span className="block text-white">Instant WhatsApp Chat</span>
-                <span className="block text-[10px] text-emerald-100 font-normal lowercase">+971 4 341 5517</span>
+                <span className="block text-[10px] text-emerald-100 font-normal lowercase">+971 50 929 6916</span>
               </div>
             </div>
             <span className="text-xs font-semibold group-hover:translate-x-1 transition-transform">→</span>
@@ -75,7 +75,7 @@ export default function VIPBookingModal({ isOpen, onClose, initialService }: VIP
 
           {/* VIP Home Visit WhatsApp (Desktop & Mobile) */}
           <a
-            href={`https://wa.me/97143415517?text=${encodeURIComponent(
+            href={`https://wa.me/971509296916?text=${encodeURIComponent(
               `Hello Ghazal Al Madeena! I would like to request a VIP Home / Hotel Measurement visit in Dubai for: ${serviceTitle}.`
             )}`}
             target="_blank"
@@ -107,7 +107,7 @@ export default function VIPBookingModal({ isOpen, onClose, initialService }: VIP
               </div>
               <div className="text-left">
                 <span className="block text-white">Call Showroom Line</span>
-                <span className="block text-[10px] text-bronze-300 font-normal">04 341 5517 (Al Bada')</span>
+                <span className="block text-[10px] text-bronze-300 font-normal">04 341 5517 (Al Bada)</span>
               </div>
             </div>
             <span className="text-xs font-semibold group-hover:translate-x-1 transition-transform">→</span>
@@ -118,7 +118,7 @@ export default function VIPBookingModal({ isOpen, onClose, initialService }: VIP
         <div className="mt-6 pt-4 border-t border-charcoal-900/10 text-center">
           <p className="text-[11px] text-charcoal-500 flex items-center justify-center gap-1">
             <MapPin className="w-3.5 h-3.5 text-bronze-500" />
-            <span>Showroom: Al Satwa Road, Al Bada' - Dubai • Tel: 04 341 5517</span>
+            <span>Showroom: Ghazal Al Madeena Tailoring and Textile LLC, Al Bada - Dubai</span>
           </p>
         </div>
       </div>

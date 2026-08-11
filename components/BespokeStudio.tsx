@@ -18,11 +18,14 @@ export default function BespokeStudio({ onOpenBookingWithService }: BespokeStudi
   const [selectedFit, setSelectedFit] = useState('classic');
 
   const garments = [
-    { id: 'kandura', label: 'Emirati Kandura', sublabel: 'From AED 220', basePrice: 220, turnaround: '2 - 3 Days' },
-    { id: 'suit', label: 'Executive Suit', sublabel: 'From AED 850', basePrice: 850, turnaround: '4 - 6 Days' },
-    { id: 'abaya', label: 'Haute Couture Abaya', sublabel: 'From AED 350', basePrice: 350, turnaround: '3 - 4 Days' },
+    { id: 'emirati_kandura', label: 'Emirati Kandura', sublabel: 'From AED 220', basePrice: 220, turnaround: '2 - 3 Days' },
+    { id: 'saudi_kandura', label: 'Saudi Kandura', sublabel: 'From AED 230', basePrice: 230, turnaround: '2 - 3 Days' },
+    { id: 'kuwaiti_kandura', label: 'Kuwaiti Kandura', sublabel: 'From AED 240', basePrice: 240, turnaround: '2 - 3 Days' },
+    { id: 'suit', label: 'Executive Men Suit', sublabel: 'From AED 850', basePrice: 850, turnaround: '4 - 6 Days' },
     { id: 'blazer', label: 'Custom Blazer', sublabel: 'From AED 550', basePrice: 550, turnaround: '3 - 5 Days' },
-    { id: 'shirt', label: 'Bespoke Shirt', sublabel: 'From AED 180', basePrice: 180, turnaround: '2 - 3 Days' },
+    { id: 'safari_suit', label: 'Bespoke Safari Suit', sublabel: 'From AED 650', basePrice: 650, turnaround: '3 - 5 Days' },
+    { id: 'pakistani_dress', label: 'Pakistani Dress / Shalwar Kameez', sublabel: 'From AED 250', basePrice: 250, turnaround: '2 - 3 Days' },
+    { id: 'alterations', label: 'Shirt & Pant Alterations', sublabel: 'From AED 90', basePrice: 90, turnaround: '1 - 2 Days' },
   ];
 
   const fabrics = [
@@ -46,7 +49,7 @@ export default function BespokeStudio({ onOpenBookingWithService }: BespokeStudi
 
   const getWhatsAppUrl = () => {
     const text = `Hello Ghazal Al Madeena! I would like to inquire & book a ${activeGarment.label} using ${activeFabric.label} (Fit: ${selectedFit}). Estimated quote: AED ${estimatedPrice}.`;
-    return `https://wa.me/97143415517?text=${encodeURIComponent(text)}`;
+    return `https://wa.me/971509296916?text=${encodeURIComponent(text)}`;
   };
 
   return (

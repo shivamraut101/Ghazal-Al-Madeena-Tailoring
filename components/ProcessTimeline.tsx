@@ -16,7 +16,7 @@ export default function ProcessTimeline() {
     {
       num: '02',
       title: 'Anatomical Measurement',
-      desc: 'Capture over 25 precise anatomical metrics at our Al Bada’ showroom or during a VIP home measurement visit.',
+      desc: 'Capture over 25 precise anatomical metrics at our Al Bada showroom or during a VIP home measurement visit.',
     },
     {
       num: '03',
@@ -95,7 +95,7 @@ export default function ProcessTimeline() {
               <div className="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
                 <Magnetic intensity={0.2} className="w-full sm:w-auto">
                   <a
-                    href="https://wa.me/97143415517?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20start%20my%20custom%20bespoke%20fitting."
+                    href="https://wa.me/971509296916?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20start%20my%20custom%20bespoke%20fitting."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-full transition-all shadow-md"

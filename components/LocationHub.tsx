@@ -12,7 +12,7 @@ interface LocationHubProps {
 export default function LocationHub({ onOpenBooking }: LocationHubProps) {
   const [copiedAddress, setCopiedAddress] = useState(false);
 
-  const addressText = "Ghazal Al Madeena Tailoring and Textile LLC, Al Satwa Road, Al Bada' - Dubai, UAE";
+  const addressText = "Ghazal Al Madeena Tailoring and Textile LLC, Al Bada - Dubai, UAE";
 
   const handleCopyAddress = () => {
     navigator.clipboard.writeText(addressText);
@@ -30,7 +30,7 @@ export default function LocationHub({ onOpenBooking }: LocationHubProps) {
               Showroom Location
             </span>
             <h2 className="heading-serif text-3xl sm:text-4xl font-bold text-charcoal-900">
-              Visit Our Atelier in <span className="italic text-bronze-600 font-normal">Al Bada'</span>
+              Visit Our Atelier in <span className="italic text-bronze-600 font-normal">Al Bada</span>
             </h2>
             <p className="text-sm sm:text-base text-charcoal-600">
               Situated in Dubai’s famous heritage tailoring district. Stop by our showroom or call for direct concierge assistance.
@@ -65,7 +65,7 @@ export default function LocationHub({ onOpenBooking }: LocationHubProps) {
                         <h4 className="text-xs uppercase tracking-wider font-bold text-charcoal-900">Showroom Address</h4>
                         <p className="text-xs sm:text-sm text-charcoal-600 mt-1 leading-relaxed">
                           Ghazal Al Madeena Tailoring and Textile LLC<br />
-                          Al Satwa Road, Al Bada' - Dubai, UAE
+                          Al Bada - Dubai, UAE
                         </p>
                       </div>
                     </div>
@@ -103,12 +103,12 @@ export default function LocationHub({ onOpenBooking }: LocationHubProps) {
                       <h4 className="text-xs uppercase tracking-wider font-bold text-charcoal-900">WhatsApp Direct</h4>
                       <p className="text-xs sm:text-sm text-charcoal-600 mt-1">
                         <a
-                          href="https://wa.me/97143415517"
+                          href="https://wa.me/971509296916"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="font-bold text-emerald-700 hover:underline"
                         >
-                          +971 4 341 5517 (Click to Chat)
+                          +971 50 929 6916 (Click to Chat)
                         </a>
                       </p>
                     </div>
@@ -120,9 +120,10 @@ export default function LocationHub({ onOpenBooking }: LocationHubProps) {
                     </div>
                     <div>
                       <h4 className="text-xs uppercase tracking-wider font-bold text-charcoal-900">Operating Hours</h4>
-                      <p className="text-xs text-charcoal-600 mt-1">
-                        Saturday – Thursday: 9:00 AM – 10:00 PM<br />
-                        Friday: 4:00 PM – 10:00 PM
+                      <p className="text-xs text-charcoal-600 mt-1 leading-relaxed">
+                        Sat – Mon, Wed & Thu: 9:00 AM – 10:30 PM<br />
+                        Tuesday: 9:00 AM – 10:00 PM<br />
+                        Friday: 10:00 AM – 10:00 PM
                       </p>
                     </div>
                   </div>
@@ -133,7 +134,7 @@ export default function LocationHub({ onOpenBooking }: LocationHubProps) {
               <div className="pt-2">
                 <Magnetic intensity={0.15} className="w-full">
                   <a
-                    href="https://wa.me/97143415517?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20schedule%20an%20atelier%20fitting%20in%20Al%20Bada'."
+                    href="https://wa.me/971509296916?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20schedule%20an%20atelier%20fitting%20in%20Al%20Bada."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider py-4 rounded-xl transition-all shadow-md flex items-center justify-center gap-2"
@@ -150,12 +151,12 @@ export default function LocationHub({ onOpenBooking }: LocationHubProps) {
           <InView transition={{ duration: 0.7, delay: 0.3 }} className="lg:col-span-7 flex">
             <div className="bg-white p-3 rounded-3xl border border-charcoal-900/10 shadow-luxury-light min-h-[420px] overflow-hidden w-full">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14436.425123985172!2d55.2678!3d25.2155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f429177a64115%3A0xb7f5f9e7bb3e2a2c!2sAl%20Bada&#39;%20-%20Dubai!5e0!3m2!1sen!2sae!4v1700000000000!5m2!1sen!2sae"
+                src="https://maps.google.com/maps?q=Ghazal%20Al%20Madeena%20Tailoring%20and%20Textile%20LLC%2C%20Al%20Bada%20-%20Dubai&t=&z=16&ie=UTF8&iwloc=&output=embed"
                 className="w-full h-full min-h-[400px] rounded-2xl border-0"
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Ghazal Al Madeena Tailoring Al Bada Dubai Location"
+                title="Ghazal Al Madeena Tailoring and Textile LLC, Al Bada - Dubai"
               />
             </div>
           </InView>

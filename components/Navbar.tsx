@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { Phone, Calendar, Menu, X, MessageCircle } from 'lucide-react';
 import { GlowEffect } from '@/components/core/glow-effect';
 
+import GazelleLogo from '@/components/GazelleLogo';
+
 interface NavbarProps {
   onOpenBooking: () => void;
 }
@@ -33,9 +35,7 @@ export default function Navbar({ onOpenBooking }: NavbarProps) {
         <div className="flex items-center justify-between gap-2">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 sm:gap-3.5 group flex-shrink-0">
-            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-gold-gradient flex items-center justify-center text-white font-serif font-bold text-base sm:text-xl shadow-gold-glow group-hover:scale-105 transition-transform">
-              G
-            </div>
+            <GazelleLogo className="w-9 h-9 sm:w-11 sm:h-11" size={44} />
             <div>
               <span className="block font-serif text-sm sm:text-lg font-bold tracking-tight text-charcoal-900 group-hover:text-bronze-600 transition-colors leading-tight">
                 GHAZAL AL MADEENA
@@ -78,7 +78,7 @@ export default function Navbar({ onOpenBooking }: NavbarProps) {
 
             {/* Desktop WhatsApp Direct */}
             <a
-              href="https://wa.me/97143415517?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20inquire%20about%20bespoke%20tailoring."
+              href="https://wa.me/971509296916?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20inquire%20about%20bespoke%20tailoring."
               target="_blank"
               rel="noopener noreferrer"
               className="hidden md:flex items-center gap-2 text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-600/20 hover:bg-emerald-600 hover:text-white px-4 py-2 rounded-full transition-all shadow-sm"
@@ -174,13 +174,13 @@ export default function Navbar({ onOpenBooking }: NavbarProps) {
               <span>Call 04 341 5517</span>
             </a>
             <a
-              href="https://wa.me/97143415517"
+              href="https://wa.me/971509296916"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-600/20 py-2.5 rounded-full"
             >
               <MessageCircle className="w-4 h-4" />
-              <span>WhatsApp Chat (+971 4 341 5517)</span>
+              <span>WhatsApp Chat (+971 50 929 6916)</span>
             </a>
             <button
               onClick={() => {

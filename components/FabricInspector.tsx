@@ -28,7 +28,7 @@ export default function FabricInspector() {
       weight: '120g / m²',
       season: 'Dubai Summer & All Year',
       desc: 'Silky smooth feel with natural wrinkle resistance. The gold standard for royal Emirati Kanduras in the UAE.',
-      image: '/images/kandura.png',
+      image: '/images/kandura.webp',
     },
     {
       id: 'giza',
@@ -39,7 +39,7 @@ export default function FabricInspector() {
       weight: '140g / m²',
       season: 'All-Year Comfort',
       desc: 'Extra-long staple cotton fibers woven for luminous sheen, extreme durability, and soft hand-feel.',
-      image: '/images/textiles.png',
+      image: '/images/textiles.webp',
     },
     {
       id: 'wool',
@@ -50,7 +50,7 @@ export default function FabricInspector() {
       weight: '240g / m²',
       season: 'Autumn / Winter / Air-Con',
       desc: 'Lightweight worsted wool with high twist count. Drapes naturally and resists creasing during executive travel.',
-      image: '/images/suit.png',
+      image: '/images/suit.webp',
     },
     {
       id: 'cashmere',
@@ -61,7 +61,7 @@ export default function FabricInspector() {
       weight: '320g / m²',
       season: 'Winter & Evening Gala',
       desc: 'Ultra-rare cashmere fibers sourced for velvety warmth, opulent soft touch, and regal presence.',
-      image: '/images/abaya.png',
+      image: '/images/abaya.webp',
     },
   ];
 
@@ -175,7 +175,7 @@ export default function FabricInspector() {
               {/* Direct 1-Click WhatsApp Concierge CTA */}
               <Magnetic intensity={0.15} className="w-full pt-4 border-t border-charcoal-900/10">
                 <a
-                  href={`https://wa.me/97143415517?text=${encodeURIComponent(
+                  href={`https://wa.me/971509296916?text=${encodeURIComponent(
                     `Hello Ghazal Al Madeena! I am interested in seeing swatches for ${current.name} (Code: ${current.code}).`
                   )}`}
                   target="_blank"

@@ -38,14 +38,14 @@ export default function CraftComparisonShowcase() {
               >
                 {/* Left Image: Raw Uncut Fabric Bolt */}
                 <ImageComparisonImage
-                  src="/images/compare_before.png"
+                  src="/images/compare_before.webp"
                   alt="Raw Un-cut Japanese Cotton Textile Bolt"
                   position="left"
                 />
 
                 {/* Right Image: Finished Handcrafted Garment */}
                 <ImageComparisonImage
-                  src="/images/compare_after.png"
+                  src="/images/compare_after.webp"
                   alt="Finished Handcrafted Emirati Kandura Masterpiece"
                   position="right"
                 />
@@ -70,12 +70,12 @@ export default function CraftComparisonShowcase() {
             <div className="mt-6 sm:mt-8 text-center flex flex-col sm:flex-row items-center justify-between gap-4 p-5 sm:p-6 bg-white rounded-2xl border border-bronze-300/40 shadow-sm">
               <div className="text-left">
                 <span className="text-xs font-bold uppercase tracking-wider text-charcoal-900 block">Experience Artisanal Precision</span>
-                <span className="text-xs text-charcoal-600">Select your fabric bolt in our Al Bada' showroom or request a home visit.</span>
+                <span className="text-xs text-charcoal-600">Select your fabric bolt in our Al Bada showroom or request a home visit.</span>
               </div>
 
               <Magnetic intensity={0.2} className="w-full sm:w-auto">
                 <a
-                  href="https://wa.me/97143415517?text=Hello%20Ghazal%20Al%20Madeena,%20I%20saw%20your%20bespoke%20craftsmanship%20comparison%20and%20would%20like%20to%20book%20a%20fitting."
+                  href="https://wa.me/971509296916?text=Hello%20Ghazal%20Al%20Madeena,%20I%20saw%20your%20bespoke%20craftsmanship%20comparison%20and%20would%20like%20to%20book%20a%20fitting."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-full transition-all shadow-md"

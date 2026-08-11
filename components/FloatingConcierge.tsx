@@ -19,7 +19,7 @@ export default function FloatingConcierge() {
       {/* WhatsApp Direct Concierge */}
       <Magnetic intensity={0.25}>
         <a
-          href="https://wa.me/97143415517?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20inquire%20about%20custom%20tailoring."
+          href="https://wa.me/971509296916?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20inquire%20about%20custom%20tailoring."
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 sm:px-5 sm:py-3.5 rounded-full shadow-2xl border border-emerald-400/30 transition-all text-xs font-bold uppercase tracking-wider group"
