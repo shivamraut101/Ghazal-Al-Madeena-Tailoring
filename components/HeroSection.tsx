@@ -81,15 +81,6 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
                     <span className="whitespace-nowrap">WHATSAPP DIRECT CHAT</span>
                   </a>
                 </Magnetic>
-
-                {/* Direct Store Call Line (Mobile & Tablet Only - Hidden on Desktop Web) */}
-                <a
-                  href="tel:043415517"
-                  className="w-full sm:w-auto lg:hidden inline-flex items-center justify-center gap-2 text-charcoal-600 hover:text-charcoal-900 font-sans text-xs font-semibold uppercase tracking-wider transition-colors px-3 py-3.5 whitespace-nowrap flex-shrink-0"
-                >
-                  <Phone className="w-3.5 h-3.5 text-bronze-500 flex-shrink-0" />
-                  <span className="whitespace-nowrap">Call Store 04 341 5517</span>
-                </a>
               </div>
             </InView>
 
