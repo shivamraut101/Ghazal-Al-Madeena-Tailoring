@@ -47,9 +47,9 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
 
             {/* CTAs with GlowEffect & Magnetic Motion Primitives */}
             <InView transition={{ duration: 0.6, delay: 0.3 }}>
-              <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              <div className="pt-2 flex flex-col sm:flex-row sm:flex-wrap lg:flex-nowrap items-stretch sm:items-center gap-3.5 sm:gap-4">
                 {/* Primary CTA with Glow Effect */}
-                <Magnetic intensity={0.2} className="w-full sm:w-auto">
+                <Magnetic intensity={0.2} className="w-full sm:w-auto flex-shrink-0">
                   <div className="relative w-full sm:w-auto">
                     <GlowEffect
                       colors={['#B89243', '#D4AF37', '#E6C575', '#B89243']}
@@ -60,35 +60,35 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
                     />
                     <button
                       onClick={onOpenBooking}
-                      className="relative w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-charcoal-900 hover:bg-bronze-600 text-white font-bold text-xs uppercase tracking-wider px-8 py-4 rounded-full transition-all shadow-luxury-hover group"
+                      className="relative w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-charcoal-900 hover:bg-bronze-600 text-white font-bold text-xs uppercase tracking-wider px-8 py-4 rounded-full transition-all shadow-luxury-hover group whitespace-nowrap"
                     >
-                      <Sparkles className="w-4 h-4 text-bronze-300 group-hover:rotate-12 transition-transform" />
-                      <span>BOOK VIP FITTING CONSULTATION</span>
-                      <ArrowRight className="w-4 h-4 text-bronze-300 group-hover:translate-x-1 transition-transform" />
+                      <Sparkles className="w-4 h-4 text-bronze-300 group-hover:rotate-12 transition-transform flex-shrink-0" />
+                      <span className="whitespace-nowrap">BOOK VIP FITTING CONSULTATION</span>
+                      <ArrowRight className="w-4 h-4 text-bronze-300 group-hover:translate-x-1 transition-transform flex-shrink-0" />
                     </button>
                   </div>
                 </Magnetic>
 
                 {/* Secondary Direct WhatsApp Action */}
-                <Magnetic intensity={0.15} className="w-full sm:w-auto">
+                <Magnetic intensity={0.15} className="w-full sm:w-auto flex-shrink-0">
                   <a
                     href="https://wa.me/971509296916?text=Hello%20Ghazal%20Al%20Madeena,%20I%20would%20like%20to%20inquire%20about%20custom%20tailoring."
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider px-7 py-4 rounded-full transition-all shadow-md hover:shadow-lg"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider px-7 py-4 rounded-full transition-all shadow-md hover:shadow-lg whitespace-nowrap"
                   >
-                    <MessageCircle className="w-4 h-4 text-white" />
-                    <span>WHATSAPP DIRECT CHAT</span>
+                    <MessageCircle className="w-4 h-4 text-white flex-shrink-0" />
+                    <span className="whitespace-nowrap">WHATSAPP DIRECT CHAT</span>
                   </a>
                 </Magnetic>
 
                 {/* Direct Store Call Line */}
                 <a
                   href="tel:043415517"
-                  className="w-full sm:w-auto text-charcoal-600 hover:text-charcoal-900 font-sans text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors px-4 py-3.5"
+                  className="w-full sm:w-auto text-charcoal-600 hover:text-charcoal-900 font-sans text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors px-3 py-3.5 whitespace-nowrap flex-shrink-0"
                 >
-                  <Phone className="w-3.5 h-3.5 text-bronze-500" />
-                  <span>Call Store 04 341 5517</span>
+                  <Phone className="w-3.5 h-3.5 text-bronze-500 flex-shrink-0" />
+                  <span className="whitespace-nowrap">Call Store 04 341 5517</span>
                 </a>
               </div>
             </InView>
