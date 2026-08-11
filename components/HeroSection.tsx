@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { Phone, ArrowRight, ShieldCheck, Sparkles, MessageCircle, Star } from 'lucide-react';
+import { Phone, ArrowRight, Sparkles, MessageCircle, Star } from 'lucide-react';
 import { AnimatedNumberInView } from '@/components/core/animated-number-in-view';
 import { TextRoll } from '@/components/core/text-roll';
 import { GlowEffect } from '@/components/core/glow-effect';
