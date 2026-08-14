@@ -63,7 +63,7 @@ export default function FabricInspector() {
       weight: '220g / m²',
       season: 'Smart Casual All-Season',
       desc: 'Premium Spanish twill chino fabric with subtle stretch, superior durability, and smooth finish ideal for tailored Italian pants.',
-      image: '/images/alterations.webp',
+      image: '/images/italian_pant.png',
     },
     {
       id: 'gabardine',

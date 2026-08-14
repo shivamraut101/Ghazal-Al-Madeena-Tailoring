@@ -99,7 +99,7 @@ export default function CollectionGrid({ onOpenBookingWithService }: CollectionG
       categoryLabel: 'Custom Trousers',
       title: 'Tailored Italian Pant',
       desc: 'Hand-cut Italian trousers crafted with precision waist adjustment, crisp front pleats, and premium Spanish Chino & TR Suiting textiles.',
-      image: '/images/alterations.webp',
+      image: '/images/italian_pant.png',
       serviceName: 'Tailored Italian Pant',
       badge: 'Italian Fit',
       specs: ['Spanish Chino / TR Suiting', 'Precision Waist Taper', '2-3 Days Turnaround'],
