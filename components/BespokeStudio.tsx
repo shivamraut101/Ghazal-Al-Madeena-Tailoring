@@ -13,27 +13,28 @@ interface BespokeStudioProps {
 }
 
 export default function BespokeStudio({ onOpenBookingWithService }: BespokeStudioProps) {
-  const [selectedGarment, setSelectedGarment] = useState('kandura');
-  const [selectedFabric, setSelectedFabric] = useState('cotton');
+  const [selectedGarment, setSelectedGarment] = useState('blazer');
+  const [selectedFabric, setSelectedFabric] = useState('japanese_fabric');
   const [selectedFit, setSelectedFit] = useState('classic');
 
   const garments = [
+    { id: 'blazer', label: 'Blazer', sublabel: 'From AED 550', basePrice: 550, turnaround: '3 - 5 Days' },
+    { id: 'suit', label: "Men's Suit", sublabel: 'From AED 850', basePrice: 850, turnaround: '4 - 6 Days' },
+    { id: 'shirt', label: 'Shirt', sublabel: 'From AED 180', basePrice: 180, turnaround: '2 - 3 Days' },
+    { id: 'italian_pant', label: 'Italian Pant', sublabel: 'From AED 220', basePrice: 220, turnaround: '2 - 3 Days' },
     { id: 'emirati_kandura', label: 'Emirati Kandura', sublabel: 'From AED 220', basePrice: 220, turnaround: '2 - 3 Days' },
     { id: 'saudi_kandura', label: 'Saudi Kandura', sublabel: 'From AED 230', basePrice: 230, turnaround: '2 - 3 Days' },
     { id: 'kuwaiti_kandura', label: 'Kuwaiti Kandura', sublabel: 'From AED 240', basePrice: 240, turnaround: '2 - 3 Days' },
-    { id: 'suit', label: 'Executive Men Suit', sublabel: 'From AED 850', basePrice: 850, turnaround: '4 - 6 Days' },
-    { id: 'blazer', label: 'Custom Blazer', sublabel: 'From AED 550', basePrice: 550, turnaround: '3 - 5 Days' },
-    { id: 'safari_suit', label: 'Bespoke Safari Suit', sublabel: 'From AED 650', basePrice: 650, turnaround: '3 - 5 Days' },
-    { id: 'pakistani_dress', label: 'Pakistani Dress / Shalwar Kameez', sublabel: 'From AED 250', basePrice: 250, turnaround: '2 - 3 Days' },
-    { id: 'alterations', label: 'Shirt & Pant Alterations', sublabel: 'From AED 90', basePrice: 90, turnaround: '1 - 2 Days' },
+    { id: 'shalwar_kameez', label: 'Shalwar Kameez', sublabel: 'From AED 250', basePrice: 250, turnaround: '2 - 3 Days' },
   ];
 
   const fabrics = [
-    { id: 'cotton', label: 'Egyptian Giza Cotton', sublabel: 'Standard', multiplier: 1.0 },
-    { id: 'linen', label: 'Pure French Linen', sublabel: '+25% Grade', multiplier: 1.25 },
-    { id: 'wool', label: 'Super 150s Italian Wool', sublabel: '+60% Grade', multiplier: 1.6 },
-    { id: 'cashmere', label: 'Kashmiri Cashmere', sublabel: '+120% Grade', multiplier: 2.2 },
-    { id: 'silk', label: 'Mulberry Silk', sublabel: '+90% Grade', multiplier: 1.9 },
+    { id: 'japanese_fabric', label: 'Japanese Fabric', sublabel: 'Standard Grade', multiplier: 1.0 },
+    { id: 'suiting_fabric', label: 'Suiting Fabric', sublabel: '+60% Grade', multiplier: 1.6 },
+    { id: 'wash_wear', label: 'Wash & Wear', sublabel: '+20% Grade', multiplier: 1.2 },
+    { id: 'giza_cotton', label: 'Giza Cotton', sublabel: '+35% Grade', multiplier: 1.35 },
+    { id: 'spanish_cotton', label: 'Spanish Cotton', sublabel: '+45% Grade', multiplier: 1.45 },
+    { id: 'indonesian_fabric', label: 'Indonesian Fabric', sublabel: '+15% Grade', multiplier: 1.15 },
   ];
 
   const fits = [
